@@ -10,19 +10,23 @@ Todo funciona **sin internet**: el código se ejecuta dentro del juego, aislado 
 - **La compu de tu casa:** bandeja de pedidos, negociación del precio con cada cliente, editor de código, pruebas automáticas y un manual con la teoría y ejemplos para cada pedido.
 - **Vida diaria:** el día pasa mientras trabajás, hay cuentas que pagar, la reputación sube con cada trabajo bien hecho y aparecen clientes nuevos.
 - **Tu casa, a tu gusto:** muebles, decoración y ropa del bazar, y libros de la librería.
+- **Aprender de verdad:** clientes que te traen código roto para arreglar, clientes que vuelven con un cambio sobre tu propio trabajo, y un panel de progreso con lo que dominás, tus errores más comunes y qué te conviene practicar.
+- **Un pueblo con vida:** día y noche, comercios con horario (y siesta), gente que pasea y vecinos que se acuerdan de vos.
+- **Pedidos de la comunidad:** cualquiera (por ejemplo, un profe para su curso) puede armar pedidos nuevos en un archivo y compartirlos. Cómo hacerlos: [docs/pedidos-comunidad.md](https://github.com/rulo19xd/codigo-a-pedido-releases/blob/main/pedidos-comunidad.md).
+- **Talleres propios:** con lo que ganás podés armar un **banco de electrónica** (con multímetro para encontrar fallas) y un **rack de sistemas y redes**, cada uno con su compu y sus propios clientes.
 
 ## Contenido
 
-**174 pedidos** con su manual, en todos estos temas:
+**185 pedidos** con su manual, en todos estos temas:
 
 | Tema | Qué se practica |
 |---|---|
 | Programación | Python (con NumPy, pandas y Matplotlib), JavaScript, TypeScript, Java, C, C++, Go y Rust |
 | Web | HTML y CSS, Bootstrap, Tailwind, React, Vue, Angular y Next.js |
 | Bases de datos | SQL, y cuándo conviene cada motor (SQLite, PostgreSQL, MySQL, SQL Server) |
-| Industria | PLC (texto estructurado, escalera y GRAFCET), lazos PID, esquemas eléctricos, pantallas HMI, Node-RED, Arduino y robótica, con simuladores en vivo |
+| Industria (banco de electrónica) | PLC (texto estructurado, escalera y GRAFCET), lazos PID, esquemas eléctricos, pantallas HMI, Node-RED, Arduino y robótica, con simuladores en vivo, y un multímetro para medir circuitos y encontrar fallas |
 | Electrónica y teoría | Compuertas lógicas, autómatas, complejidad de algoritmos y lógica |
-| Sistemas | Consola de Linux, Docker, redes y ciberseguridad (siempre del lado de la defensa) |
+| Sistemas (rack) | Consola de Linux, Docker, un simulador de redes (cables, IP, máscara, puerta de enlace y DNS) y ciberseguridad (siempre del lado de la defensa) |
 | Inteligencia artificial | Regresión, clasificación, perceptrón, redes neuronales y visión artificial |
 | Hardware | Diagnóstico de una PC que no arranca, discos, memoria, fuentes y mejoras |
 | **Inglés técnico** | App "Inglés" con 62 lecciones en 3 niveles (ejercicios que se corrigen solos y escuchas) y clientes de otros países que te escriben en inglés |
@@ -47,9 +51,10 @@ Para desinstalarlo: **Configuración → Aplicaciones → Código a Pedido → D
    cd Codigo-a-Pedido-<versión>-linux-x64
    ./jugar.sh
    ```
-3. Si no abre, instalá las bibliotecas que usa (Ubuntu/Debian): `sudo apt install libgtk-3-0 libnss3 libasound2 libgbm1` (en Ubuntu 24.04 o más nuevo, `libasound2t64`).
+3. Para tener el ícono en el menú de aplicaciones y en el escritorio, corré una vez `./crear-acceso.sh` (si movés la carpeta, volvé a correrlo).
+4. Si no abre, instalá las bibliotecas que usa (Ubuntu/Debian): `sudo apt install libgtk-3-0 libnss3 libasound2 libgbm1` (en Ubuntu 24.04 o más nuevo, `libasound2t64`).
 
-La versión de Linux todavía se probó poco: si algo falla, avisá. Los pedidos de **Rust** necesitan el compilador de Rust instalado con rustup y el destino WebAssembly (`rustup target add wasm32-wasip1`); sin eso aparecen con candado. Para desinstalar, borrá la carpeta (la partida queda en `~/.config/codigo-a-pedido`).
+La versión de Linux todavía se probó poco: si algo falla, avisá. Los pedidos de **Rust** necesitan el compilador de Rust instalado con rustup y el destino WebAssembly (`rustup target add wasm32-wasip1`); sin eso aparecen con candado. Para desinstalar, corré `./crear-acceso.sh --quitar` y borrá la carpeta (la partida queda en `~/.config/Código a Pedido`).
 
 ## Requisitos
 
