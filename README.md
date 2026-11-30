@@ -29,6 +29,8 @@ Todo funciona **sin internet**: el código se ejecuta dentro del juego, aislado 
 
 ## Cómo bajarlo e instalarlo
 
+### Windows
+
 1. Entrá a la [última versión](../../releases/latest).
 2. En **Assets**, bajá **`Codigo-a-Pedido-Setup-<versión>.exe`** (unos 315 MB). Los otros dos archivos (`.blockmap` y `latest.yml`) son para las actualizaciones: no hace falta bajarlos.
 3. Abrí el archivo. Windows va a mostrar **"Windows protegió tu PC"** porque el juego todavía no tiene firma digital: tocá **Más información** y después **Ejecutar de todas formas**.
@@ -36,13 +38,26 @@ Todo funciona **sin internet**: el código se ejecuta dentro del juego, aislado 
 
 Para desinstalarlo: **Configuración → Aplicaciones → Código a Pedido → Desinstalar**.
 
+### Linux (64 bits)
+
+1. En la [última versión](../../releases/latest), bajá **`Codigo-a-Pedido-<versión>-linux-x64.tar.gz`** (unos 205 MB).
+2. Descomprimilo y abrí el juego desde una terminal:
+   ```sh
+   tar -xzf Codigo-a-Pedido-<versión>-linux-x64.tar.gz
+   cd Codigo-a-Pedido-<versión>-linux-x64
+   ./jugar.sh
+   ```
+3. Si no abre, instalá las bibliotecas que usa (Ubuntu/Debian): `sudo apt install libgtk-3-0 libnss3 libasound2 libgbm1` (en Ubuntu 24.04 o más nuevo, `libasound2t64`).
+
+La versión de Linux todavía se probó poco: si algo falla, avisá. Los pedidos de **Rust** necesitan el compilador de Rust instalado con rustup y el destino WebAssembly (`rustup target add wasm32-wasip1`); sin eso aparecen con candado. Para desinstalar, borrá la carpeta (la partida queda en `~/.config/codigo-a-pedido`).
+
 ## Requisitos
 
 Estimados: todavía no se probó en muchas computadoras distintas.
 
 | | Mínimos | Recomendados |
 |---|---|---|
-| Sistema | Windows 10 de 64 bits | Windows 11 de 64 bits |
+| Sistema | Windows 10 de 64 bits o Linux de 64 bits | Windows 11 de 64 bits |
 | Procesador | 2 núcleos | 4 núcleos o más |
 | Memoria RAM | 4 GB | 8 GB |
 | Espacio en disco | 1,5 GB libres | 2 GB libres |
@@ -51,7 +66,7 @@ Estimados: todavía no se probó en muchas computadoras distintas.
 
 Más memoria y más núcleos se notan sobre todo al compilar pedidos de C++, Java o Rust y al usar Python con NumPy o pandas.
 
-**Para las escuchas de inglés** hace falta una voz en inglés en Windows: **Configuración → Hora e idioma → Voz → Agregar voces → English (United States)**. Sin esa voz, el juego muestra el texto de los diálogos.
+**Para las escuchas de inglés** hace falta una voz en inglés en el sistema. En Windows: **Configuración → Hora e idioma → Voz → Agregar voces → English (United States)**. Sin esa voz, el juego muestra el texto de los diálogos.
 
 ## Actualizaciones
 
@@ -61,5 +76,7 @@ El juego se actualiza solo:
 - Te avisa con un cartel cuando está lista, y se instala **al cerrar el juego**.
 - También podés buscarla a mano en **Opciones → Actualizaciones**.
 - Tu partida guardada se conserva entre versiones.
+
+En **Linux** el juego no se actualiza solo: avisa cuando sale una versión nueva y en **Opciones → Actualizaciones** hay un botón que abre esta página para bajarla. Tu partida se conserva.
 
 Si instalaste una versión anterior a la 0.2.0, bajá la última desde [acá](../../releases/latest): esas versiones no se actualizan solas.
