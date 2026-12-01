@@ -9,15 +9,18 @@ Todo funciona **sin internet**: el código se ejecuta dentro del juego, aislado 
 - **Un pueblo para recorrer**, inspirado en el centro de San Juan: plaza, peatonales, comercios y vecinos con los que hablar.
 - **La compu de tu casa:** bandeja de pedidos, negociación del precio con cada cliente, editor de código, pruebas automáticas y un manual con la teoría y ejemplos para cada pedido.
 - **Vida diaria:** el día pasa mientras trabajás, hay cuentas que pagar, la reputación sube con cada trabajo bien hecho y aparecen clientes nuevos.
-- **Tu casa, a tu gusto:** muebles, decoración y ropa del bazar, y libros de la librería.
+- **Tu casa, a tu gusto:** muebles, decoración y ropa del bazar, libros de la librería, un cuarto extra cuando te alcance la plata y un gato que se sube al teclado.
 - **Aprender de verdad:** clientes que te traen código roto para arreglar, clientes que vuelven con un cambio sobre tu propio trabajo, y un panel de progreso con lo que dominás, tus errores más comunes y qué te conviene practicar.
-- **Un pueblo con vida:** día y noche, comercios con horario (y siesta), gente que pasea y vecinos que se acuerdan de vos.
+- **Un pueblo con vida:** día y noche, lluvia y viento Zonda, autos que respetan los semáforos, comercios con horario (y siesta), gente que pasea al perro o se sienta en la plaza, y vecinos que se acuerdan de vos.
+- **Eventos:** el desafío del día, hackatones en el club, la feria de ciencias y clientes con historias de varios pedidos. Con buena fama podés contratar un aprendiz.
+- **Práctica libre:** una consola de cada lenguaje para probar lo que quieras.
+- **Accesibilidad:** letra más grande, alto contraste y teclas a elección.
 - **Pedidos de la comunidad:** cualquiera (por ejemplo, un profe para su curso) puede armar pedidos nuevos en un archivo y compartirlos. Cómo hacerlos: [docs/pedidos-comunidad.md](https://github.com/rulo19xd/codigo-a-pedido-releases/blob/main/pedidos-comunidad.md).
 - **Talleres propios:** con lo que ganás podés armar un **banco de electrónica** (con multímetro para encontrar fallas) y un **rack de sistemas y redes**, cada uno con su compu y sus propios clientes.
 
 ## Contenido
 
-**185 pedidos** con su manual, en todos estos temas:
+**188 pedidos** con su manual, en todos estos temas:
 
 | Tema | Qué se practica |
 |---|---|
